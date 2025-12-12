@@ -101,6 +101,8 @@ RSA, AES(256bit) GSM A5/1 & A5/2 analysis.
 * 💲 Hourly rate: **$40/hr**
 * 🚀 Let’s build something great together!
 * [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/milan-nikolic-849443318)
+* [![Portfolio](https://img.shields.io/badge/Portfolio-milannikolic.dev-black?style=for-the-badge&logo=vercel&logoColor=white)](https://milannikolic.dev)
+
 
 ---
 
